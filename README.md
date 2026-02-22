@@ -71,13 +71,13 @@ You might wonder: "If it writes skills into Qoder, won't it collect them back th
 
 ```bash
 # Global installation (Recommended)
-npm install -g ai-skills-sync
+npm install -g ai-skills-gateway
 
 # Or install locally in a project
-npm install ai-skills-sync --save-dev
+npm install ai-skills-gateway --save-dev
 
 # Or run directly via npx (No installation required)
-npx ai-skills-sync sync
+npx ai-skills-gateway sync
 ```
 
 ## 🚀 Quick Start (Idiot-proof)
@@ -209,13 +209,13 @@ Phase 4: 📤 分发 (Distribute)  ← 将完整技能集分发到每个启用�
 
 ```bash
 # 全局安装（推荐）
-npm install -g ai-skills-sync
+npm install -g ai-skills-gateway
 
 # 或在项目中局部安装
-npm install ai-skills-sync --save-dev
+npm install ai-skills-gateway --save-dev
 
 # 或通过 npx 直接运行（无需安装）
-npx ai-skills-sync sync
+npx ai-skills-gateway sync
 ```
 
 ## 🚀 极简用法（傻瓜式）

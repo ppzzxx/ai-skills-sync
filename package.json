@@ -1,6 +1,6 @@
 {
-    "name": "ai-skills-sync",
-    "version": "2.0.0",
+    "name": "ai-skills-gateway",
+    "version": "1.0.0",
     "description": "An elegant, lightweight, out-of-the-box global skills synchronization gateway for multi-agent frameworks.",
     "bin": {
         "aisync": "bin/aisync.js"
