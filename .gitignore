@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.env
+.DS_Store
+
+# 开发相关的测试项目和文件
+test-project/
+.agent/
+.opencode/
+.qoder/
+.claude_code/
+npm-debug.log*
+
+# 开发相关的文档不开源
+DEVELOPMENT.md
